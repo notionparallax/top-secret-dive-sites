@@ -1,6 +1,6 @@
 # Top secret dive sites
 
-A joke list of dive sites, used to show that Subsurface can read dive sites
+A fictional list of dive sites, used to show that Subsurface can read dive sites
 from more than one source. **None of these sites are real.** Please don't
 dive them, and please don't copy them anywhere.
 
